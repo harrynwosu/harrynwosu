@@ -16,8 +16,6 @@ I'm a software engineer and part-time graduate CS student at Georgia Tech origin
     
 🌱 I’m currently learning backend development in ***Go*** and ***Hacklang/PHP.***
 
-📫 Reach me by email @ harold.nwosu@gmail.com
-
 <!--
 **harrynwosu/harrynwosu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
